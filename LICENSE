@@ -1,0 +1,52 @@
+Copyright (c) 2026 Cepesh. All rights reserved.
+
+PROPRIETARY SOFTWARE
+
+THIRD-PARTY COMPONENTS
+
+This Software includes third-party components distributed under their own
+licenses. The most important is Mosh (libmosh-client.so), licensed under the
+GNU GPL v3 or later with the Mosh OpenSSL exception. The terms of this
+LICENSE apply only to Cepesh's own code and do not limit the rights granted
+to you by the licenses of third-party components. See THIRD_PARTY_NOTICES.md,
+LICENSES/, and SOURCE_OFFER.md.
+
+This software and associated documentation files (the "Software") are the
+exclusive property of the copyright holder. The Software is provided to end
+users under the following terms:
+
+1. GRANT OF LICENSE.
+   You are granted a limited, non-exclusive, non-transferable, revocable
+   license to install and use the compiled application on devices you own
+   or control, solely for personal or internal business purposes.
+
+2. RESTRICTIONS.
+   You may NOT:
+   - copy, modify, merge, publish, distribute, sublicense, or sell copies
+     of the Software or any portion thereof, except for third-party
+     components to the extent their own licenses permit;
+   - reverse engineer, decompile, or disassemble the Software, except to
+     the extent expressly permitted by applicable law or by the license of
+     a third-party component;
+   - remove or alter any copyright, trademark, or other proprietary
+     notices from the Software;
+   - use the Software to develop a competing product.
+
+3. NO SOURCE CODE.
+   No source code for Cepesh's own code is provided, licensed, or implied.
+   Possession of the compiled application does not grant any rights to
+   Cepesh's source code. Source code for third-party components is provided
+   under those components' licenses; see LICENSES/ and SOURCE_OFFER.md.
+
+4. NO WARRANTY.
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+5. LIMITATION OF LIABILITY.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+For licensing inquiries, contact the copyright holder.

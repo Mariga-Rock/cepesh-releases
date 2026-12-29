@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Telegram-поддержка @cepesh_app_bot
+    url: https://t.me/cepesh_app_bot
+    about: Вопросы, помощь, личные обращения и отчёты об уязвимостях (не публикуйте их в Issues).
+  - name: Условия, политика и возврат
+    url: https://mariga-rock.github.io/ru/cepesh/
+    about: Публичные условия использования, политика конфиденциальности, доставка и возврат.

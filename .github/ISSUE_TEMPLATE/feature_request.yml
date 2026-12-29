@@ -1,0 +1,48 @@
+name: Идея или предложение
+description: Сценарий или улучшение для Cepesh Public
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за идею! Можно писать по-русски или по-английски.
+
+        Учтите: часть функций (агент, туннели портов, SFTP, TOTP) в Public
+        недоступна — они есть только в закрытых сборках или скрыты флагами.
+        Не прикладывайте секреты, ключи и реальные адреса серверов.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Задача или сценарий
+      description: Что вы пытаетесь сделать и что сейчас мешает
+      placeholder: "Когда я ..., мне нужно ..., но сейчас ..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Предложение
+      description: Как могло бы выглядеть решение (необязательно)
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Альтернативы
+      description: Чем вы обходитесь сейчас или что уже пробовали (необязательно)
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Сборка
+      options:
+        - Public (Free)
+        - Public + Pro
+        - Не знаю
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Проверки
+      options:
+        - label: В тексте нет паролей, ключей, токенов и реальных адресов серверов
+          required: true

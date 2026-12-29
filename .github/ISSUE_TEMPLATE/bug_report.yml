@@ -1,0 +1,73 @@
+name: Ошибка (Bug)
+description: Сообщение об ошибке или сбое в Cepesh Public
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за отчёт! Можно писать по-русски или по-английски.
+
+        **Не прикладывайте пароли, приватные ключи, токены, реальные IP и
+        логины серверов.** Отчёты об уязвимостях — не в Issues, см.
+        `SECURITY.md` в корне репозитория.
+
+        Для вопросов и личной поддержки: Telegram [@cepesh_app_bot](https://t.me/cepesh_app_bot).
+  - type: input
+    id: app-version
+    attributes:
+      label: Версия Cepesh
+      description: "Настройки → О программе"
+      placeholder: "0.3.21"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Устройство и версия Android
+      placeholder: "Pixel 7, Android 14"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Что сломалось
+      options:
+        - Подключение SSH
+        - Mosh / постоянная сессия
+        - Терминал, вкладки, split-view
+        - Импорт / экспорт / бэкап
+        - Настройки, темы, лицензия
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Что произошло
+      description: Шаги воспроизведения, ожидаемое и фактическое поведение
+      placeholder: |
+        1. ...
+        2. ...
+        Ожидал(а): ...
+        Получил(а): ...
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Диагностика (необязательно)
+      description: |
+        Можно вставить фрагмент из «Настройки → Поддержка и обратная связь»
+        после ручной проверки на секреты. Не вставляйте сырые логи с адресами
+        и ключами.
+      render: text
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Проверки
+      options:
+        - label: В тексте нет паролей, ключей, токенов и реальных адресов серверов
+          required: true
+        - label: Я не публикую здесь отчёт об уязвимости (для него есть SECURITY.md)
+          required: true
